@@ -18,6 +18,7 @@ vendor/bin/golem
 - **[Writing tests](Writing-Tests)**
 - **[Golems](Golems)**
 - **[Assertions](Assertions)**
+- **[Server plugin](Server-Plugin)**
 
 ## Reference
 
