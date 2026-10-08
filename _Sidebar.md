@@ -8,6 +8,7 @@
 - [Assertions](Assertions)
 - [Server plugin](Server-Plugin)
 - [Fuzzing](Fuzzing)
+- [Benchmark](Benchmark)
 
 **Reference**
 
