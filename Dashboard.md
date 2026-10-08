@@ -1,4 +1,4 @@
-> 📚 Documentation of Golem **v0.5.0**, the latest release · [Other versions](Versions)
+> 📚 Documentation of Golem **v0.5.1**, the latest release · [Other versions](Versions)
 
 `golem ui` opens a dashboard in your browser for the plugin in the current folder:
 

@@ -12,7 +12,7 @@ vendor/bin/golem init
 vendor/bin/golem
 ```
 
-> 📚 This wiki documents Golem **v0.5.0**, the latest release. [Older versions](Versions)
+> 📚 This wiki documents Golem **v0.5.1**, the latest release. [Older versions](Versions)
 
 ## Guide
 

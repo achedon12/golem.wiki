@@ -1,4 +1,4 @@
-> 📚 Documentation of Golem **v0.5.0**, the latest release · [Other versions](Versions)
+> 📚 Documentation of Golem **v0.5.1**, the latest release · [Other versions](Versions)
 
 This guide takes a plugin with no tests to a green test run in about five minutes.
 
@@ -42,6 +42,9 @@ vendor/bin/golem
 
 The first run downloads PocketMine and its PHP build (a few dozen MB, once). After that, a run takes a couple of
 seconds to boot the server plus well under a second per test.
+
+Prefer clicking? `vendor/bin/golem ui` opens a [dashboard](Dashboard) in your browser to run the
+tests, follow them live, and build new ones without writing PHP.
 
 ## 4. Write a real test
 

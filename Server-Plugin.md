@@ -1,4 +1,4 @@
-> 📚 Documentation of Golem **v0.5.0**, the latest release · [Other versions](Versions)
+> 📚 Documentation of Golem **v0.5.1**, the latest release · [Other versions](Versions)
 
 Golem is also a regular plugin for your **development server**. Drop it in `plugins/` and spawn
 simulated players with `/golem`: test a minigame, a PvP arena or a queue alone, without starting

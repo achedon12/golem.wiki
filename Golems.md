@@ -1,4 +1,4 @@
-> 📚 Documentation of Golem **v0.5.0**, the latest release · [Other versions](Versions)
+> 📚 Documentation of Golem **v0.5.1**, the latest release · [Other versions](Versions)
 
 A golem is a simulated player. Spawn one from a test with `yield $this->golem('Name')` (the name
 is optional: `Golem1`, `Golem2`… otherwise).
