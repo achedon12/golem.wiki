@@ -1,4 +1,4 @@
-> 📚 Documentation of Golem **v0.6.0**, the latest release · [Other versions](Versions)
+> 📚 Documentation of Golem **v0.7.0**, the latest release · [Other versions](Versions)
 
 `golem ui` opens a dashboard in your browser for the plugin in the current folder:
 
@@ -40,6 +40,10 @@ number of servers, coverage, and run:
   each file's code with the lines that ran in green and the others in red;
 - the console output of the run is there too, as the command line prints it.
 
+Tick **Watch** to keep it running: whenever a file of `src/`, `tests/` or `resources/` changes,
+the tests you picked run again on their own, as soon as your editor has finished saving. **Repeat**
+and **Random order** run them several times, shuffled, to find [flaky tests](Writing-Tests#flaky-tests).
+
 ## Building a test without writing PHP
 
 The **Scenario editor** builds a test from golems and steps:
@@ -64,6 +68,12 @@ for each crash.
 The **Benchmark** tab runs [`golem bench`](Benchmark): the TPS and tick usage of each step
 fill a chart and a table as golems join, then the plugin's slowest listeners and tasks are listed.
 The chart also shows your previous benchmarks, faded, to see whether a change made things slower.
+
+## Mutation testing
+
+The **Mutation** tab runs [`golem mutate`](Mutation-Testing): each mutant appears as a square, green
+when the tests caught it and red when it survived, and the survivors are listed with the line they
+changed.
 
 ## History
 

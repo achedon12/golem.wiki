@@ -1,4 +1,4 @@
-> 📚 Documentation of Golem **v0.6.0**, the latest release · [Other versions](Versions)
+> 📚 Documentation of Golem **v0.7.0**, the latest release · [Other versions](Versions)
 
 ```
  vendor/bin/golem                       PocketMine-MP (official PHP build)

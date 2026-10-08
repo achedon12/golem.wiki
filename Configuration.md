@@ -1,4 +1,4 @@
-> 📚 Documentation of Golem **v0.6.0**, the latest release · [Other versions](Versions)
+> 📚 Documentation of Golem **v0.7.0**, the latest release · [Other versions](Versions)
 
 Golem works without any configuration when run from a plugin folder with a `tests/` folder.
 
@@ -9,6 +9,8 @@ golem [run] [options]
 golem init [--no-workflow]
 golem fuzz [--duration=60] [--golems=3] [--seed=<n>] [--write-tests]
 golem ui [--port=<port>] [--no-open]
+golem mutate [--workers=2] [--max=200] [--min-score=<percent>]
+golem compat <plugin...>
 golem bench [--players=20] [--duration=60] [--min-tps=<tps>] [--save-baseline=<file>] [--baseline=<file>]
 ```
 
@@ -21,8 +23,14 @@ golem bench [--players=20] [--duration=60] [--min-tps=<tps>] [--save-baseline=<f
 | `--compare=<version>` | | Run the tests on the configured version, then on this one (a version or a fork), and report what changes (see [Forks](#pocketmine-mp-forks)) |
 | `--coverage` | | After the run, list the plugin's commands the tests never ran, listeners they never called and lines of `src/` that never ran (see [Coverage](Writing-Tests#coverage)) |
 | `--coverage-clover=<file>` | | Also write line coverage as a Clover XML report (implies `--coverage`) |
+| `--repeat=<n>` | `1` | Run every test `n` times; tests that pass in some runs and fail in others are listed as flaky |
+| `--random-order[=<seed>]` | | Shuffle the order of the tests (a new order on every repetition), to find tests that depend on the ones before them. The seed is printed: pass it again to get the same order |
+| `--stop-on-failure` | | Stop at the first test that fails or errors |
 | `--parallel=<n>` | `1` | Split the test files between `n` servers running side by side. Each class runs on one server, so tests of a class still share it; tests of different classes must not depend on each other |
+| `--with=<plugin,...>` | | Load other plugins (phars or folders) next to yours for this run (see [Compatibility](Compatibility)) |
 | `--log-junit=<file>` | | Also write a JUnit XML report (needs `ext-dom`) |
+| `--report-html=<file>` | | Also write a self-contained HTML report: results, failures with their code, coverage |
+| `--report-markdown=<file>` | | Also write a Markdown summary, as the action's pull request comment |
 | `--log-events=<file>` | | Also write the run as JSON lines, one per event (started, each test, finished with the summary and coverage), for tools that follow it |
 | `--teamcity` | | Report with [TeamCity service messages](Continuous-Integration#teamcity) instead of the usual output |
 | `--timeout=<seconds>` | `600` | Stop a run that takes longer than this |
