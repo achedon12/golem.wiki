@@ -5,6 +5,7 @@ Golem works without any configuration when run from a plugin folder with a `test
 ```
 golem [run] [options]
 golem init [--no-workflow]
+golem fuzz [--duration=60] [--golems=3] [--seed=<n>]
 ```
 
 | Option | Default | Description |
@@ -27,6 +28,9 @@ golem init [--no-workflow]
 
 Exit codes: `0` when every test passed (or was skipped), `1` when a test failed or the server
 crashed, `2` for usage errors such as a missing `plugin.yml`.
+
+`golem fuzz` takes `--path`, `--pocketmine`, `--php`, `--phar` and `--verbose`, plus its
+own options: see [Fuzzing](Fuzzing).
 
 ## composer.json
 

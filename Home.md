@@ -19,6 +19,7 @@ vendor/bin/golem
 - **[Golems](Golems)**
 - **[Assertions](Assertions)**
 - **[Server plugin](Server-Plugin)**
+- **[Fuzzing](Fuzzing)**
 
 ## Reference
 
