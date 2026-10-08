@@ -1,4 +1,4 @@
-> 📚 Documentation of Golem **v0.4.0**, the latest release · [Other versions](Versions)
+> 📚 Documentation of Golem **v0.5.0**, the latest release · [Other versions](Versions)
 
 Every assertion takes an optional last `$message` argument that replaces the default failure
 message. When one fails, the test stops and the report shows what was expected, what was found,
