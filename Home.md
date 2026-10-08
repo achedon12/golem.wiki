@@ -24,6 +24,7 @@ vendor/bin/golem
 - **[Fuzzing](Fuzzing)**
 - **[Benchmark](Benchmark)**
 - **[Mutation testing](Mutation-Testing)**
+- **[Compatibility](Compatibility)**
 - **[Dashboard](Dashboard)**
 
 ## Reference
