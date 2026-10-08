@@ -23,6 +23,7 @@ vendor/bin/golem
 - **[Server plugin](Server-Plugin)**
 - **[Fuzzing](Fuzzing)**
 - **[Benchmark](Benchmark)**
+- **[Mutation testing](Mutation-Testing)**
 - **[Dashboard](Dashboard)**
 
 ## Reference
