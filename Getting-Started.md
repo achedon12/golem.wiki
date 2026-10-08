@@ -1,4 +1,4 @@
-> 📚 Documentation of Golem **v0.5.1**, the latest release · [Other versions](Versions)
+> 📚 Documentation of Golem **v0.6.0**, the latest release · [Other versions](Versions)
 
 This guide takes a plugin with no tests to a green test run in about five minutes.
 
