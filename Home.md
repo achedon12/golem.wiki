@@ -12,6 +12,8 @@ vendor/bin/golem init
 vendor/bin/golem
 ```
 
+> 📚 This wiki documents Golem **v0.4.0**, the latest release. [Older versions](Versions)
+
 ## Guide
 
 - **[Getting started](Getting-Started)**

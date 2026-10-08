@@ -1,3 +1,5 @@
+> 📚 Documentation of Golem **v0.4.0**, the latest release · [Other versions](Versions)
+
 Tests check what you thought of. `golem fuzz` looks for what you did not: it starts a server with
 your plugin, connects a few golems, and has them do random things for a minute. Every exception
 the plugin throws is reported, with the actions that led to it.

@@ -1,3 +1,5 @@
+> 📚 Documentation of Golem **v0.4.0**, the latest release · [Other versions](Versions)
+
 How many players can the server hold with your plugin? `golem bench` starts a server with it and
 brings golems in, a few at a time. They walk around, jump and chat while Golem measures how the
 server holds up, then lists the listeners and tasks of the plugin that took the most time.

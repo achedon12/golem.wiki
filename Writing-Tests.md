@@ -1,3 +1,5 @@
+> 📚 Documentation of Golem **v0.4.0**, the latest release · [Other versions](Versions)
+
 ## Where tests live
 
 Golem loads every `.php` file in your tests folder (`tests/` by default, see
